@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Cinq mini-jeux gratuits pour une pause arcade.">
+  <title>Game Zone — La salle d’arcade</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap top-inner">
+      <a class="brand" href="#" id="brand"><span class="brand-icon" aria-hidden="true">✦</span> GAME<span class="brand-accent">ZONE</span></a>
+      <span class="total"><span aria-hidden="true">★</span> <strong id="total">0</strong> pts</span>
+    </div>
+  </header>
+  <main class="wrap">
+    <div id="home">
+      <section class="hero" aria-labelledby="intro">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> LA SALLE D’ARCADE</p>
+          <h1 id="intro">Game <em>Zone<span>.</span></em></h1>
+          <p>Cinq mini-jeux, une pause bien méritée. Choisis ton jeu et bats tes records.</p>
+          <a class="button" href="#games">Explorer les jeux</a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <span class="spark spark-one">✦</span><span class="spark spark-two">✧</span><span class="spark spark-three">✦</span>
+          <div class="pad">
+            <div class="pad-detail"></div><div class="dpad"></div>
+            <div class="pad-buttons"><i></i><i></i><i></i><i></i></div>
+            <div class="pad-slots"><i></i><i></i></div>
+          </div>
+        </div>
+      </section>
+      <section id="games" aria-labelledby="catalog">
+        <div class="section-head"><h2 id="catalog">Les jeux</h2><span>5 MINI-JEUX</span></div>
+        <div class="catalog" id="cards"></div>
+      </section>
+    </div>
+    <section id="play" hidden aria-labelledby="game-title">
+      <button class="back" id="back" type="button">Retour à l’accueil</button>
+      <div class="arena">
+        <div class="arena-head"><h1 id="game-title" tabindex="-1"></h1><span class="total"><span aria-hidden="true">★</span> <strong id="points">0</strong> pts</span></div>
+        <p id="rules"></p>
+        <p id="status" role="status"></p>
+        <div id="board"></div>
+        <button class="button" id="restart" type="button">Recommencer</button>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">Game Zone <span aria-hidden="true">✦</span> La salle d’arcade</footer>
+</body>
+</html>
